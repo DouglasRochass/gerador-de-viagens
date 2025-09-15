@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Seu Roteiro para {{ destino_titulo }}</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <h1>Roteiro Mágico para {{ destino_titulo }} ✨</h1>
+        
+        <div class="roteiro-box">
+            {{ roteiro_gerado | safe }}
+        </div>
+
+        <a href="/" class="back-button">← Criar Outro Roteiro</a>
+    </div>
+</body>
+</html>

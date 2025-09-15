@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gerador de Roteiros de Viagem AI</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <h1>Gerador de Roteiros de Viagem AI ✈️</h1>
+        <p>Diga-nos para onde quer ir e nós criamos o roteiro perfeito!</p>
+        
+        <form action="http://127.0.0.1:5000/gerar_roteiro" method="POST">
+
+            <label for="origem">Origem:</label>
+            <input type="text" id="origem" name="origem" placeholder="Ex: São Paulo, Fortaleza" required>
+            
+            <label for="destino">Destino:</label>
+            <input type="text" id="destino" name="destino" placeholder="Ex: Paris, França" required>
+            
+            <label for="duracao">Duração (em dias):</label>
+            <input type="number" id="duracao" name="duracao" placeholder="Ex: 5" required>
+            
+            <label for="orcamento">Orçamento (em reais):</label>
+            <input type="number" id="orcamento" name="orcamento" placeholder="Ex: 1150" required>
+            
+            <label for="interesses">Interesses:</label>
+            <textarea id="interesses" name="interesses" rows="3" placeholder="Ex: arte, história, boa comida" required></textarea>
+            
+            <button type="submit">Gerar Roteiro</button>
+        </form>
+    </div>
+</body>
+</html>
